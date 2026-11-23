@@ -7,12 +7,24 @@ int main()
     int xw=0, ow=0, dw=0;
     char yn;
      char xn[50], on[50];
+    
     printf("***Welcome to Classic TIC TAC TOE GAME***\n");
+    printf("Do you want to play with Human (H) or Computer (C)? ");
+    scanf(" %c", &mode);
+
+  if (mode == 'c')
+    {
+        sprintf(xn, "Computer");
+        printf("Enter Name of Player O (You): ");
+        scanf("%s", on);
+    }
+    else 
+  {
      printf("Enter Name of Player X: ");
      scanf("%s", xn);
      printf("Enter Name of Player O: ");
      scanf("%s", on);
-
+  }
     do {
         int t,d;
         char n[10]= {"0123456789"};
@@ -130,6 +142,7 @@ return 0;
 
 
 }
+
 
 
 

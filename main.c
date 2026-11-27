@@ -92,11 +92,11 @@ int main()
                     break;
                 
         }
-            if(t%2==0&&t<9)
+            if(t % 2 == 0 && t < 9)
                 {
                     printf("%s (X) This is Your Turn: ", xn);
                 }
-                if(t%2!=0&&t<9)
+                if(t % 2 != 0 && t < 9)
                 {
                     printf("%s (O) This is Your Turn: ", on);
                 }

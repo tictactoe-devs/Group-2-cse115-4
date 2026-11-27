@@ -28,6 +28,12 @@ int main()
     do {
         int t,d;
         char n[10]= {"0123456789"};
+        
+        for(int i=1; i<=9; i++)
+        {
+            n[i] = '0' + i;
+        }
+
         for(t=0; t<=9; t++)
         {
 

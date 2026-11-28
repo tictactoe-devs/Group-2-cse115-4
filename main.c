@@ -88,7 +88,7 @@ int main()
                 else if (t==9)
                 {
                     printf("The Match is Draw!\n");
-                    dw=dw+1;
+                    dw = dw + 1;
                     break;
                 
         }

@@ -93,6 +93,19 @@ int main()
                 
         }
             if(t % 2 == 0 && t < 9)
+              
+            {
+                if (mode == 'c' || mode == 'C')
+                {
+                    printf("Computer (X) is thinking...\n");
+                    Sleep(2000);
+
+                    int moveFound = 0;
+
+
+
+
+                
                 {
                     printf("%s (X) This is Your Turn: ", xn);
                 }

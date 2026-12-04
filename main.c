@@ -135,7 +135,7 @@ int main()
                                     n[i] = backup;
                                     break;
                                 }
-                              
+                                n[i] = backup;
                             }
                         }
                     }

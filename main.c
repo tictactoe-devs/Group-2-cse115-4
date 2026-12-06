@@ -140,9 +140,20 @@ int main()
                         }
                     }
                     
+             if (!moveFound) {
+                        if (t == 0) {
+                            d = 1;
+                        }
+                        else if (t == 2) {
+
+                            if (n[3] != 'x' && n[3] != 'o') d = 3;
+                            else if (n[7] != 'x' && n[7] != 'o') d = 7;
+                            else if (n[9] != 'x' && n[9] != 'o') d = 9;
+                        }
 
 
-                    
+
+     
 
                 
                 {

@@ -159,6 +159,24 @@ int main()
                             else if (n[9] != 'x' && n[9] != 'o') d = 9;
                             else if (n[7] != 'x' && n[7] != 'o') d = 7;
                         }
+                        else
+                            {
+
+                            if (n[2] != 'x' && n[2] != 'o') d = 2;
+                            else if (n[4] != 'x' && n[4] != 'o') d = 4;
+                            else if (n[8] != 'x' && n[8] != 'o') d = 8;
+                            else if (n[6] != 'x' && n[6] != 'o') d = 6;
+                            else
+                            {
+
+                                for (int i = 1; i <= 9; i++)
+                                {
+                                    if (n[i] != 'x' && n[i] != 'o') { d = i; break; }
+                                }
+                            }
+                        }
+                    }
+                }
 
 
 

@@ -152,9 +152,21 @@ int main()
                         }
 
 
+                        else if (t == 4)
+                        {
 
+                            if (n[3] != 'x' && n[3] != 'o') d = 3;
+                            else if (n[9] != 'x' && n[9] != 'o') d = 9;
+                            else if (n[7] != 'x' && n[7] != 'o') d = 7;
+                        }
+
+
+
+                 
      
 
+
+                
                 
                 {
                     printf("%s (X) This is Your Turn: ", xn);

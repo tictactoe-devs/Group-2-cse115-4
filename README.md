@@ -1,4 +1,4 @@
-❌⭕ A classic two-player Tic-Tac-Toe game. Designed with modularity, clean input validation, and real-time rendering.
+❌⭕ An UNBEATABLE Tic-Tac-Toe game. Designed with modularity, clean input validation, and real-time rendering.
 ---
 ## ✨ Features
 
@@ -10,7 +10,7 @@
 ## 🛠️ Tech Stack
 
 *   **Language:** C (C99 standard)
-*   **Libraries Used:** `<stdio.h>` (Standard Input/Output)
+*   **Libraries Used:** '<stdio.h>', '<stdlib.h>', and <windows.h>
 ---
 ## 🚀 How to Implement and Run
 

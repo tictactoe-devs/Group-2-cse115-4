@@ -5,7 +5,7 @@
 int main()
 {
     int xw=0, ow=0, dw=0;
-    char yn;
+    char yn, mode;
      char xn[50], on[50];
     
     printf("***Welcome to Classic TIC TAC TOE GAME***\n");

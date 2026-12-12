@@ -98,7 +98,7 @@ int main()
                 if (mode == 'c' || mode == 'C')
                 {
                     printf("Computer (X) is thinking...\n");
-                    Sleep(2000);
+                    Sleep(5479);
 
                     int moveFound = 0;
 

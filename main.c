@@ -185,15 +185,17 @@ int main()
 
 
                 
-                
+                else
                 {
                     printf("%s (X) This is Your Turn: ", xn);
+                    scanf("%d", &d);
                 }
-                if(t % 2 != 0 && t < 9)
+            }
+                else if(t % 2 != 0 && t < 9)
                 {
                     printf("%s (O) This is Your Turn: ", on);
+                    scanf("%d", &d);
                 }
-                scanf("%d", &d);
 
                 if (d > 0 && d < 10 && n[d] != 'o' && n[d] != 'x')
                 {
@@ -204,8 +206,11 @@ int main()
                 }
                 else
                 {
+                   if (!((mode == 'c' || mode == 'C') && t % 2 == 0))
+                   {
                     printf("Invalid Input\n");
                    Sleep(2000);
+                   }
                     t--;
                     continue;
 

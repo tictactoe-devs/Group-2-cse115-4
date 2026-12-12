@@ -69,8 +69,6 @@ int main()
                 break;
             }
 
-
-            
             if ((n[1]==n[2] && n[2]==n[3] && n[3]=='x') ||
                 (n[4]==n[5] && n[5]==n[6] && n[6]=='x') ||
                 (n[7]==n[8] && n[8]==n[9] && n[9]=='x') ||
@@ -179,12 +177,6 @@ int main()
                 }
 
 
-
-                 
-     
-
-
-                
                 else
                 {
                     printf("%s (X) This is Your Turn: ", xn);
@@ -199,7 +191,7 @@ int main()
 
                 if (d > 0 && d < 10 && n[d] != 'o' && n[d] != 'x')
                 {
-                    if(t%2==0)
+                    if(t % 2 == 0)
                         n[d] = 'x';
                     else
                         n[d] = 'o';
@@ -215,17 +207,12 @@ int main()
                     continue;
 
                 }
-            
-
-
+         
   }
         printf("Would You Like to Play Again? (Y/N): ");
         scanf(" %c", &yn);
 
-
-
     }
-
 
 
 while(yn=='y');
@@ -235,15 +222,7 @@ printf("Number of Times %s (X) Win: %d\n", xn, xw);
 printf("Number of Times %s (O) Win: %d\n", on, ow);
 printf("Number of Draw Matches: %d\n",dw);
 
-
 return 0;
-
-
-
-
-
-
-
 
 }
 

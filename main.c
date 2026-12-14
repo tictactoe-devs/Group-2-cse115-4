@@ -215,7 +215,7 @@ int main()
     }
 
 
-while(yn=='y');
+while(yn == 'y' || yn == 'Y');
 
 printf("Final Score:\n");
 printf("Number of Times %s (X) Win: %d\n", xn, xw);

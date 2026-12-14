@@ -12,7 +12,7 @@ int main()
     printf("Do you want to play with Human (H) or Computer (C)? ");
     scanf(" %c", &mode);
 
-  if (mode == 'c')
+  if (mode == 'c' || mode == 'C')
     {
         sprintf(xn, "Computer");
         printf("Enter Name of Player O (You): ");

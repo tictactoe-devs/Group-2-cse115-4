@@ -31,7 +31,7 @@ Follow these steps to get the game running on your local machine:
 ---
 ### 1. Prerequisites
 Make sure you have a C compiler installed on your system. You can check if GCC is installed by running this in your terminal:
-```
+
 
 
 

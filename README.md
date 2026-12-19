@@ -32,11 +32,3 @@ Follow these steps to get the game running on your local machine:
 ### 1. Prerequisites
 Make sure you have a C compiler installed on your system. You can check if GCC is installed by running this in your terminal:
 ```
-### Group Members :
-
-| **Name** | **Student ID** | 
-|:---|:---:|
-| Muntasir Mamun Fahim | 2631896042| |
-| Istiaq Ahmed | 2631652042 | |
-| Bishal saha | 2631467642 | |
-| S.M. Nahiyan Rahman Akib | 2622457042 | |
